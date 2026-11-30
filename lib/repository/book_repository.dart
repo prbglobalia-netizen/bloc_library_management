@@ -31,10 +31,12 @@ class BookRepository {
     await db?.update('books' ,book.toMap(),where: 'id = ?',whereArgs: [book.id],);
   }
 
-  Future<void> deleteBook(Book book)async{
+  Future<void>  editedBook(Book book)async{
     final db = await databaseHelper.database;
 
-    await db?.delete('books',where: 'id = ?',whereArgs: [book.id]);
+    await db?.update('books' ,book.toMap(),where: 'id = ?',whereArgs: [book.id],);
   }
+
+
 
 }
