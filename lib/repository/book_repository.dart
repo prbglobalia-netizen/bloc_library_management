@@ -31,11 +31,7 @@ class BookRepository {
     await db?.update('books' ,book.toMap(),where: 'id = ?',whereArgs: [book.id],);
   }
 
-  Future<void>  editedBook(Book book)async{
-    final db = await databaseHelper.database;
 
-    await db?.update('books' ,book.toMap(),where: 'id = ?',whereArgs: [book.id],);
-  }
 
 
 
